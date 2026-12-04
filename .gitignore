@@ -1,0 +1,33 @@
+# результаты работы
+decompiled/
+decompiled_*/
+*.cppdecomp-cache/
+cppdecomp-work/
+
+# тесты и временные файлы
+_test_tmp/
+_tmp/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# сборка
+build/
+objbuild/
+dist/
+*.obj
+*.exe
+*.pdb
+*.ilk
+!examples/demo_project/build/demo.exe
+
+# своя Ghidra: 543 МБ, в git не кладём (GitHub не примет файл >100 МБ).
+# Архив с ней публикуется отдельно как asset релиза:
+#   tools\publish_github.ps1
+# Получить локально: tools\prepare_ghidra.ps1  или  install.cmd -Vendor
+installer/vendor/*.zip
+
+# окружение
+.venv/
+venv/
+.env

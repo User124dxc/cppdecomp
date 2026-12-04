@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cppdecomp"
+version = "1.0.0"
+description = "AI-assisted C++ decompilation: Ghidra/RetDec/objdump/dumpbin + local LLM"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "cppdecomp" }]
+keywords = ["decompiler", "reverse-engineering", "ghidra", "llm", "ollama", "cpp"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: Software Development :: Disassemblers",
+]
+dependencies = []
+
+[project.scripts]
+cppdecomp = "cppdecomp.cli:main"
+
+[tool.setuptools]
+packages = ["cppdecomp", "cppdecomp.ai", "cppdecomp.backends"]
+
+[tool.setuptools.package-data]
+cppdecomp = ["ghidra_scripts/*.java"]
